@@ -8,7 +8,7 @@ public class Moto extends Veiculo{
         this.temBau = temBau;
     }
 
-    public boolean temBau() {
+    public boolean getTemBau() {
         return this.temBau;
     }
 }
