@@ -5,10 +5,14 @@ public class Moto extends Veiculo{
 
     public Moto(String placa, double capacidadePeso, boolean temBau) {
         super(placa, capacidadePeso);    
-        this.temBau = temBau;
+        this.setTemBau(temBau);
     }
 
     public boolean getTemBau() {
         return this.temBau;
+    }
+
+    private void setTemBau(boolean temBau){
+        this.temBau = temBau;
     }
 }
